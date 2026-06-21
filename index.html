@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Winter Moments — Photography Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="snow-canvas"></canvas>
+
+<header class="site-header" id="site-header">
+  <div class="nav-wrap">
+    <a href="#home" class="logo">*Winter<span>.</span></a>
+
+    <nav class="main-nav" id="main-nav">
+      <a href="#home" class="nav-link active" data-nav>Home</a>
+      <a href="#gallery" class="nav-link" data-nav>Gallery</a>
+      <a href="#about" class="nav-link" data-nav>About</a>
+      <a href="#contact" class="nav-link" data-nav>Contact</a>
+    </nav>
+
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-slider" id="hero-slider">
+    <div class="hero-slide active" style="background-image:url('image1.jpg')"></div>
+    <div class="hero-slide" style="background-image:url('image3.jpg')"></div>
+    <div class="hero-slide" style="background-image:url('image5.jpg')"></div>
+    <div class="hero-slide" style="background-image:url('image7.jpg')"></div>
+    <div class="hero-slide" style="background-image:url('image11.jpg')"></div>
+  </div>
+  <div class="hero-overlay"></div>
+
+  <div class="hero-inner">
+    <p class="hero-eyebrow">Photography &amp; Visual Story</p>
+    <h1 class="hero-title">Winter Moments</h1> 
+    <p class="hero-text">A COLLECTION OF FROZEN BEAUTY </p>
+    <a href="#gallery" class="btn">View Gallery</a>
+  </div>
+  <a href="#gallery" class="scroll-down" aria-label="Scroll down">
+    <span></span>
+  </a>
+</section>
+
+<section class="gallery" id="gallery">
+  <div class="gallery-head">
+    <p class="section-eyebrow">Selected Work</p>
+    <h2 class="section-title">The Gallery</h2>
+  </div>
+
+  <div class="masonry-grid" id="masonry-grid">
+    <figure class="masonry-item size-tall" data-index="0">
+      <img src="image1.jpg" alt="Gallery photo 1" loading="lazy">
+      <div class="img-overlay"><span>Frozen Peak</span></div>
+    </figure>
+    
+    <figure class="masonry-item" data-index="1">
+      <img src="image2.jpg" alt="Gallery photo 2" loading="lazy">
+      <div class="img-overlay"><span>Snowy Path</span></div>
+    </figure>
+    
+    <figure class="masonry-item size-wide" data-index="2">
+      <img src="image3.jpg" alt="Gallery photo 3" loading="lazy">
+      <div class="img-overlay"><span>Winter Morning</span></div>
+    </figure>
+    
+    <figure class="masonry-item" data-index="3">
+      <img src="image4.jpg" alt="Gallery photo 4" loading="lazy">
+      <div class="img-overlay"><span>Ice Crystals</span></div>
+    </figure>
+    
+    <figure class="masonry-item size-tall" data-index="4">
+      <img src="image5.jpg" alt="Gallery photo 5" loading="lazy">
+      <div class="img-overlay"><span>Quiet Woods</span></div>
+    </figure>
+    
+    <figure class="masonry-item" data-index="5">
+      <img src="image6.jpg" alt="Gallery photo 6" loading="lazy">
+      <div class="img-overlay"><span>Chilly Sunset</span></div>
+    </figure>
+    
+    <figure class="masonry-item size-wide" data-index="6">
+      <img src="image7.jpg" alt="Gallery photo 7" loading="lazy">
+      <div class="img-overlay"><span>Mountain Light</span></div>
+    </figure>
+    
+    <figure class="masonry-item" data-index="7">
+      <img src="image8.jpg" alt="Gallery photo 8" loading="lazy">
+      <div class="img-overlay"><span>Frosty Leaves</span></div>
+    </figure>
+    
+    <figure class="masonry-item size-tall" data-index="8">
+      <img src="image9.jpg" alt="Gallery photo 9" loading="lazy">
+      <div class="img-overlay"><span>Winter Breeze</span></div>
+    </figure>
+    
+    <figure class="masonry-item" data-index="9">
+      <img src="image10.jpg" alt="Gallery photo 10" loading="lazy">
+      <div class="img-overlay"><span>Snowflake Detail</span></div>
+    </figure>
+    
+    <figure class="masonry-item size-wide" data-index="10">
+      <img src="image11.jpg" alt="Gallery photo 11" loading="lazy">
+      <div class="img-overlay"><span>Cozy Cabin</span></div>
+    </figure>
+    
+    <figure class="masonry-item" data-index="11">
+      <img src="image12.jpg" alt="Gallery photo 12" loading="lazy">
+      <div class="img-overlay"><span>Deep Winter</span></div>
+    </figure>
+    
+    <figure class="masonry-item" data-index="12">
+      <img src="image13.jpg" alt="Gallery photo 13" loading="lazy">
+      <div class="img-overlay"><span>Glacial Glow</span></div>
+    </figure>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="about-image">
+    <img src="image about.jpg" alt="Photographer at work in winter setting">
+  </div>
+  <div class="about-content">
+    <p class="section-eyebrow"> </p>
+    <h2 class="section-title">About<br></h2>
+    
+    <p>Capturing the serene beauty of winter landscapes has been my passion for over a decade. Each photograph tells a story of frozen moments, quiet snowfalls, and the peaceful stillness that blankets the world during the coldest months.</p>
+    
+    <p>From the majestic mountain peaks covered in pristine snow to intimate family moments wrapped in winter warmth, my work celebrates the unique beauty that this season brings. Through my lens, I aim to preserve the fleeting magic of winter—the way light dances on ice crystals, the cozy comfort of holiday gatherings, and the breathtaking landscapes transformed by snow.</p>
+    
+    <p>My photography has been featured in various publications and exhibitions, and I continue to explore new ways to capture the essence of winter's wonder.</p>
+    
+    <div class="about-stats">
+      <div class="stat">
+        <span class="stat-num">10+</span>
+        <span class="stat-label">Years Experience</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">500+</span>
+        <span class="stat-label">Photos Captured</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="contact-inner">
+    
+    <div class="contact-head">
+      <h2 class="section-title">Get in Touch</h2>
+      <p class="contact-sub">Let's work together to capture your winter moments</p>
+    </div>
+
+    <form class="contact-form" id="contact-form">
+      <div class="form-group">
+        <label>NAME</label>
+        <input type="text" name="name" placeholder="Your Name" required>
+      </div>
+      
+      <div class="form-group">
+        <label>EMAIL</label>
+        <input type="email" name="email" placeholder="Your Email" required>
+      </div>
+      
+      <div class="form-group">
+        <label>MESSAGE</label>
+        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+      </div>
+      
+      <button type="submit" class="btn-submit">Send Message</button>
+      <p class="form-note" id="form-note"></p>
+    </form>
+
+    <div class="contact-footer-info">
+      <span> hello@wintergallery.com</span>
+      <span>+1 (555) 123-4567</span>
+      <span>Colorado, USA</span>
+    </div>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <p>&copy; 2026 Winter Gallery. All rights reserved.</p>
+  <a href="#home" class="back-top">Back to top ↑</a>
+</footer>
+
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightbox-close" aria-label="Close">&times;</button>
+  <button class="lightbox-prev" id="lightbox-prev" aria-label="Previous">&#8249;</button>
+  <img src="" alt="" id="lightbox-img">
+  <button class="lightbox-next" id="lightbox-next" aria-label="Next">&#8250;</button>
+  <span class="lightbox-counter" id="lightbox-counter"></span>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
